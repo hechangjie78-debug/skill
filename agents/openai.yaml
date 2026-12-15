@@ -1,0 +1,4 @@
+interface:
+  display_name: "海底卡通小课堂"
+  short_description: "只给主题，生成海底卡通风格教学短视频，含真实 App 轮转选题、教鞭演示和舒缓配音"
+  default_prompt: "使用 $bikini-bottom-tutorial-video，以我提供的主题制作约一分钟的海底卡通教学视频。"
